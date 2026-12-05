@@ -1,0 +1,505 @@
+{
+  "n": 2400,
+  "seed": 20261205,
+  "split": {
+    "training": 1440,
+    "calibration": 480,
+    "test": 480
+  },
+  "selected": "Random forest",
+  "threshold": 0.3,
+  "cv": {
+    "Logistic regression": {
+      "cv_auc": 0.7535080213903744,
+      "params": {
+        "model__C": 1
+      }
+    },
+    "Random forest": {
+      "cv_auc": 0.7535401069518717,
+      "params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 15
+      }
+    }
+  },
+  "metrics": {
+    "Prevalence baseline": {
+      "n": 480,
+      "events": 113,
+      "auc": 0.5,
+      "ap": 0.23541666666666666,
+      "brier": 0.17999614197530858,
+      "log_loss": 0.5457403130604944,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "mean_probability": 0.23611111111111113,
+      "event_rate": 0.23541666666666666,
+      "tn": 367,
+      "fp": 0,
+      "fn": 113,
+      "tp": 0
+    },
+    "Logistic regression": {
+      "n": 480,
+      "events": 113,
+      "auc": 0.7855609944298424,
+      "ap": 0.5591381491813444,
+      "brier": 0.14312523929842325,
+      "log_loss": 0.4445849005908541,
+      "sensitivity": 0.5575221238938053,
+      "specificity": 0.8147138964577657,
+      "mean_probability": 0.227629380211917,
+      "event_rate": 0.23541666666666666,
+      "tn": 299,
+      "fp": 68,
+      "fn": 50,
+      "tp": 63
+    },
+    "Random forest": {
+      "n": 480,
+      "events": 113,
+      "auc": 0.7789298545971883,
+      "ap": 0.5594228955518484,
+      "brier": 0.14545749895841784,
+      "log_loss": 0.4511905819665392,
+      "sensitivity": 0.5752212389380531,
+      "specificity": 0.8174386920980926,
+      "mean_probability": 0.22772405078763108,
+      "event_rate": 0.23541666666666666,
+      "tn": 300,
+      "fp": 67,
+      "fn": 48,
+      "tp": 65
+    },
+    "Selected + calibration": {
+      "n": 480,
+      "events": 113,
+      "auc": 0.7789298545971883,
+      "ap": 0.5594228955518484,
+      "brier": 0.14617780684667,
+      "log_loss": 0.4529707776553336,
+      "sensitivity": 0.5663716814159292,
+      "specificity": 0.8337874659400545,
+      "mean_probability": 0.22473686063058643,
+      "event_rate": 0.23541666666666666,
+      "tn": 306,
+      "fp": 61,
+      "fn": 49,
+      "tp": 64
+    }
+  },
+  "subgroups": {
+    "Age 18\u201339": {
+      "n": 152,
+      "events": 39,
+      "auc": 0.7467665078284547,
+      "ap": 0.5501263086310223,
+      "brier": 0.15972833914467163,
+      "log_loss": 0.4917910293686866,
+      "sensitivity": 0.6410256410256411,
+      "specificity": 0.7787610619469026,
+      "mean_probability": 0.2534328395216478,
+      "event_rate": 0.2565789473684211,
+      "tn": 88,
+      "fp": 25,
+      "fn": 14,
+      "tp": 25
+    },
+    "Age 40\u201359": {
+      "n": 166,
+      "events": 44,
+      "auc": 0.8094262295081968,
+      "ap": 0.6226711137004168,
+      "brier": 0.1530501442388741,
+      "log_loss": 0.46443284893829195,
+      "sensitivity": 0.5909090909090909,
+      "specificity": 0.8032786885245902,
+      "mean_probability": 0.23940464500518394,
+      "event_rate": 0.26506024096385544,
+      "tn": 98,
+      "fp": 24,
+      "fn": 18,
+      "tp": 26
+    },
+    "Age 60\u201380": {
+      "n": 162,
+      "events": 30,
+      "auc": 0.7674242424242425,
+      "ap": 0.5279762460853925,
+      "brier": 0.12642170242443462,
+      "log_loss": 0.4048017523874277,
+      "sensitivity": 0.43333333333333335,
+      "specificity": 0.9090909090909091,
+      "mean_probability": 0.18278228657117593,
+      "event_rate": 0.18518518518518517,
+      "tn": 120,
+      "fp": 12,
+      "fn": 17,
+      "tp": 13
+    },
+    "Access barrier absent": {
+      "n": 348,
+      "events": 53,
+      "auc": 0.7212663895107131,
+      "ap": 0.308176185329754,
+      "brier": 0.11870739423920285,
+      "log_loss": 0.3865394958488616,
+      "sensitivity": 0.2830188679245283,
+      "specificity": 0.8949152542372881,
+      "mean_probability": 0.1732301972957582,
+      "event_rate": 0.15229885057471265,
+      "tn": 264,
+      "fp": 31,
+      "fn": 38,
+      "tp": 15
+    },
+    "Access barrier present": {
+      "n": 132,
+      "events": 60,
+      "auc": 0.7349537037037037,
+      "ap": 0.713262254354301,
+      "brier": 0.21859980372090154,
+      "log_loss": 0.6281077933269417,
+      "sensitivity": 0.8166666666666667,
+      "specificity": 0.5833333333333334,
+      "mean_probability": 0.36052715487695186,
+      "event_rate": 0.45454545454545453,
+      "tn": 42,
+      "fp": 30,
+      "fn": 11,
+      "tp": 49
+    }
+  },
+  "importance": [
+    {
+      "feature": "lead_days",
+      "mean_drop": 0.08336548431434009,
+      "sd": 0.013044014070997001
+    },
+    {
+      "feature": "prior_missed",
+      "mean_drop": 0.06955161438113372,
+      "sd": 0.01502824791082674
+    },
+    {
+      "feature": "access_barrier",
+      "mean_drop": 0.0640507824745002,
+      "sd": 0.012902675172626688
+    },
+    {
+      "feature": "age",
+      "mean_drop": 0.019766825010248068,
+      "sd": 0.00843107289600758
+    },
+    {
+      "feature": "reminder",
+      "mean_drop": 0.012981963299655105,
+      "sd": 0.00770975161259356
+    },
+    {
+      "feature": "travel_minutes",
+      "mean_drop": 0.01094590195558337,
+      "sd": 0.012041307339306853
+    }
+  ],
+  "explanations": [
+    {
+      "id": "SYN-0635",
+      "base": 0.25758500257530664,
+      "probability": 0.5392608243782141,
+      "features": [
+        {
+          "name": "age",
+          "value": 55.0,
+          "contribution": -0.014814802562820018
+        },
+        {
+          "name": "travel_minutes",
+          "value": 22.5,
+          "contribution": -0.01747667465031577
+        },
+        {
+          "name": "lead_days",
+          "value": 49.0,
+          "contribution": 0.12396945434091122
+        },
+        {
+          "name": "prior_missed",
+          "value": 2.0,
+          "contribution": 0.10530981910631448
+        },
+        {
+          "name": "reminder",
+          "value": 0.0,
+          "contribution": 0.010357064698697497
+        },
+        {
+          "name": "access_barrier",
+          "value": 1.0,
+          "contribution": 0.07433096087012002
+        }
+      ]
+    },
+    {
+      "id": "SYN-0845",
+      "base": 0.25758500257530664,
+      "probability": 0.047419282065504206,
+      "features": [
+        {
+          "name": "age",
+          "value": 73.0,
+          "contribution": -0.025132954319583515
+        },
+        {
+          "name": "travel_minutes",
+          "value": 14.0,
+          "contribution": -0.04089191592148188
+        },
+        {
+          "name": "lead_days",
+          "value": 12.0,
+          "contribution": -0.046365118634553025
+        },
+        {
+          "name": "prior_missed",
+          "value": 0.0,
+          "contribution": -0.0452861451143891
+        },
+        {
+          "name": "reminder",
+          "value": 1.0,
+          "contribution": -0.012406848614047077
+        },
+        {
+          "name": "access_barrier",
+          "value": 0.0,
+          "contribution": -0.040082737905747845
+        }
+      ]
+    },
+    {
+      "id": "SYN-1571",
+      "base": 0.25758500257530664,
+      "probability": 0.12085373045704562,
+      "features": [
+        {
+          "name": "age",
+          "value": 60.0,
+          "contribution": -0.02769326284835482
+        },
+        {
+          "name": "travel_minutes",
+          "value": 38.8,
+          "contribution": 0.01980581668150469
+        },
+        {
+          "name": "lead_days",
+          "value": 11.0,
+          "contribution": -0.07469094595480608
+        },
+        {
+          "name": "prior_missed",
+          "value": 0.0,
+          "contribution": -0.046203436088872
+        },
+        {
+          "name": "reminder",
+          "value": 0.0,
+          "contribution": 0.02829483164388085
+        },
+        {
+          "name": "access_barrier",
+          "value": 0.0,
+          "contribution": -0.03624427555161369
+        }
+      ]
+    },
+    {
+      "id": "SYN-1583",
+      "base": 0.25758500257530664,
+      "probability": 0.12265760463568748,
+      "features": [
+        {
+          "name": "age",
+          "value": 77.0,
+          "contribution": -0.043991478345796226
+        },
+        {
+          "name": "travel_minutes",
+          "value": 25.5,
+          "contribution": 0.0019152189703040704
+        },
+        {
+          "name": "lead_days",
+          "value": 22.0,
+          "contribution": -0.07099278505312764
+        },
+        {
+          "name": "prior_missed",
+          "value": 2.0,
+          "contribution": 0.03832266162608911
+        },
+        {
+          "name": "reminder",
+          "value": 1.0,
+          "contribution": -0.011351259111230425
+        },
+        {
+          "name": "access_barrier",
+          "value": 0.0,
+          "contribution": -0.04882975602585803
+        }
+      ]
+    },
+    {
+      "id": "SYN-0751",
+      "base": 0.25758500257530664,
+      "probability": 0.29113281028673393,
+      "features": [
+        {
+          "name": "age",
+          "value": 55.0,
+          "contribution": -0.03133673677875103
+        },
+        {
+          "name": "travel_minutes",
+          "value": 28.1,
+          "contribution": 0.018223956089978607
+        },
+        {
+          "name": "lead_days",
+          "value": 35.0,
+          "contribution": 0.06265451217248086
+        },
+        {
+          "name": "prior_missed",
+          "value": 0.0,
+          "contribution": -0.08260670618276734
+        },
+        {
+          "name": "reminder",
+          "value": 1.0,
+          "contribution": -0.01294666888791246
+        },
+        {
+          "name": "access_barrier",
+          "value": 1.0,
+          "contribution": 0.07955945129839867
+        }
+      ]
+    },
+    {
+      "id": "SYN-0151",
+      "base": 0.25758500257530664,
+      "probability": 0.0559459208203995,
+      "features": [
+        {
+          "name": "age",
+          "value": 33.0,
+          "contribution": 0.006072348394252295
+        },
+        {
+          "name": "travel_minutes",
+          "value": 12.4,
+          "contribution": -0.027247279608199587
+        },
+        {
+          "name": "lead_days",
+          "value": 5.0,
+          "contribution": -0.08671294165581767
+        },
+        {
+          "name": "prior_missed",
+          "value": 1.0,
+          "contribution": -0.040551737515648376
+        },
+        {
+          "name": "reminder",
+          "value": 1.0,
+          "contribution": -0.01293724426780093
+        },
+        {
+          "name": "access_barrier",
+          "value": 0.0,
+          "contribution": -0.0402622271016929
+        }
+      ]
+    },
+    {
+      "id": "SYN-1964",
+      "base": 0.25758500257530664,
+      "probability": 0.4869210854358235,
+      "features": [
+        {
+          "name": "age",
+          "value": 44.0,
+          "contribution": 0.03195263292810146
+        },
+        {
+          "name": "travel_minutes",
+          "value": 33.1,
+          "contribution": 0.014433169505893406
+        },
+        {
+          "name": "lead_days",
+          "value": 20.0,
+          "contribution": -0.07298032754427276
+        },
+        {
+          "name": "prior_missed",
+          "value": 5.0,
+          "contribution": 0.12432577540132476
+        },
+        {
+          "name": "reminder",
+          "value": 0.0,
+          "contribution": 0.030554005960552737
+        },
+        {
+          "name": "access_barrier",
+          "value": 1.0,
+          "contribution": 0.10105082660891726
+        }
+      ]
+    },
+    {
+      "id": "SYN-1657",
+      "base": 0.25758500257530664,
+      "probability": 0.09136210672964393,
+      "features": [
+        {
+          "name": "age",
+          "value": 42.0,
+          "contribution": 0.028853096345855943
+        },
+        {
+          "name": "travel_minutes",
+          "value": 22.8,
+          "contribution": -0.029372776755326468
+        },
+        {
+          "name": "lead_days",
+          "value": 16.0,
+          "contribution": -0.05975949236625922
+        },
+        {
+          "name": "prior_missed",
+          "value": 0.0,
+          "contribution": -0.04809746710047898
+        },
+        {
+          "name": "reminder",
+          "value": 1.0,
+          "contribution": -0.007434393252651202
+        },
+        {
+          "name": "access_barrier",
+          "value": 0.0,
+          "contribution": -0.0504118627168028
+        }
+      ]
+    }
+  ],
+  "background_n": 32
+}
